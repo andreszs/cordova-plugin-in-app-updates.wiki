@@ -1,0 +1,7 @@
+- [Home](Home)
+- [Demo App](Demo-App)
+- [Testing In-App Updates](Testing-In-App-Updates)
+- [JavaScript Usage](JavaScript-Usage)
+- [Troubleshooting](Troubleshooting)
+- [Main Repository](https://github.com/andreszs/cordova-plugin-in-app-updates)
+- [Original Article](https://www.andreszsogon.com/cordova-in-app-update-plugin-demo-app/)

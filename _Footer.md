@@ -1,0 +1,1 @@
+[Main repository](https://github.com/andreszs/cordova-plugin-in-app-updates) · [Report an issue](https://github.com/andreszs/cordova-plugin-in-app-updates/issues) · Maintained by Andres Zsogon · [Contribute via PayPal](https://www.paypal.com/ncp/payment/GEEM324PDD9NC)
